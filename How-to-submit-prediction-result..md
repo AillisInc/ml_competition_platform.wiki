@@ -105,3 +105,8 @@
 JSON Schema for each metrics is defined at the following code.
 - [AUC](https://github.com/AillisInc/ml_competition_platform/blob/3c83dc8122c204cf1b5fbc4b03f7592242bfd55a/app/services/auc_service.rb#L26-L40)
 - [mAP](https://github.com/AillisInc/ml_competition_platform/blob/3c83dc8122c204cf1b5fbc4b03f7592242bfd55a/app/services/map_service.rb#L63-L102)
+
+## Steps to submit prediction result.
+
+
+
