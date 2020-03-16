@@ -109,4 +109,36 @@ JSON Schema for each metrics is defined at the following code.
 ## Steps to submit prediction result.
 
 
+### Competitions index
+After sign-in, you can see competitions index as 1st view.
+You can click arbitrary link in each competitions.
 
+![image](https://user-images.githubusercontent.com/12205695/76734448-464e7380-67a6-11ea-8aa7-8b983d2cabcb.png)
+
+### Versions index
+After clicking the link of one competition, you can see all the versions of the competitions.
+
+![image](https://user-images.githubusercontent.com/12205695/76735188-b9a4b500-67a7-11ea-906b-6893bc52ff62.png)
+
+### Prediction index
+After clicking the link of one version, you can see submission index in the version
+You can check ranking at the version in the competition
+
+![image](https://user-images.githubusercontent.com/12205695/76735427-3f286500-67a8-11ea-91da-1ac585d0286b.png)
+
+
+### Submit prediction result
+To submit the prediction result, Click **Submit New Prediction** button.
+
+![image](https://user-images.githubusercontent.com/12205695/76736738-beb73380-67aa-11ea-99f1-4a06b791b203.png)
+
+---
+
+After clicking button, a form to submit the prediction result is shown.
+In this form, you can attach JSON file that all the prediction result is written and input the other information to reproduce the prediction result.
+
+![image](https://user-images.githubusercontent.com/12205695/76738387-e065ea00-67ad-11ea-93d2-1542eebf1ac0.png)
+
+## Check your submission result
+
+After you submit prediction result, metrics of the competition are calculated via API server and you can check the prediction result and ranking at the screen of prediction index.
