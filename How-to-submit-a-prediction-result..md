@@ -127,7 +127,7 @@ You can check ranking at the version in the competition
 ![image](https://user-images.githubusercontent.com/12205695/76735427-3f286500-67a8-11ea-91da-1ac585d0286b.png)
 
 
-### Submit prediction result
+### Submit a prediction result
 To submit the prediction result, Click **Submit New Prediction** button.
 
 ![image](https://user-images.githubusercontent.com/12205695/76736738-beb73380-67aa-11ea-99f1-4a06b791b203.png)
