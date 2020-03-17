@@ -36,6 +36,7 @@ Common methods which should be defined at each service class is as follows
 - `metric_keys()`
 	- Method to define keys to retrieve metric values from returned JSON from Flask API server.
 	- The keys defined at this method should be also defined at JSON data returned from API server.
+	- For example, in case of mAP metrics type, `metric_keys()`returns `%w[mAP allAP allAR]`([code](https://github.com/AillisInc/ml_competition_platform/blob/510e41a32be4d529efdb64adb6e5c27b63916c57/app/services/map_service.rb#L8)). And the corresponding JSON values at Flask API is defined like [this](https://github.com/AillisInc/ml_competition_api_server/blob/14714b8a0dba4dbe5c04a63628d438d39a7dda92/metrics_util.py#L17-L21). There are the same keys as `metric_keys()` in return value dictionary.
 - `metric_for_sota()`
 	- Method to define a key of metrics to determine ranking of prediction result.
 	- This method is called at [here](https://github.com/AillisInc/ml_competition_platform/blob/510e41a32be4d529efdb64adb6e5c27b63916c57/app/models/predict_log.rb#L71).
