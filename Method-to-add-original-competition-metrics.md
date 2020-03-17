@@ -1,4 +1,6 @@
-**This document is still WIP**
+# Method to add original competition metrics 
+
+**Still WIP**
 
 ## Class diagram
 Class diagram related to the definition of competition metrics is as follows.
@@ -32,15 +34,21 @@ Common methods which should be defined at each service class is as follows
 	- method to create the request data sent to API server for metrics calculation.
 	- This method is called at [here](https://github.com/AillisInc/ml_competition_platform/blob/11c2be70ef39083c27244b20b23585110064a1fd/app/services/metrics_service.rb#L28)
 - `metric_keys()`
-	- WIP
+	- Method to define keys to retrieve metric values from returned JSON from Flask API server.
+	- The keys defined at this method should be also defined at JSON data returned from API server.
 - `metric_for_sota()`
-	- WIP
+	- Method to define a key of metrics to determine ranking of prediction result.
+	- This method is called at [here](https://github.com/AillisInc/ml_competition_platform/blob/510e41a32be4d529efdb64adb6e5c27b63916c57/app/models/predict_log.rb#L71).
+	- If a new record can achieve highest score according to metrics defined by this key, slack notification is sent to the arbitrary channel specified at `SLACK_WEBHOOK_URL` environment variable.
 - `unique_key`
-	- WIP
+	- Define the unique key to judge whether the records between submitted predictions and answer data are matched.
+	- This method is called at [here](https://github.com/AillisInc/ml_competition_platform/blob/510e41a32be4d529efdb64adb6e5c27b63916c57/app/models/predict_log.rb#L120)
 - `prediction_json_schema`
-	- WIP
+	- Define the JSON shema of prediction result submitted by user.
+	- According to this definition, JSON format of submitted result is validated.
 - `answer_json_schema`
-	- WIP
+	- Define the JSON schema of answer data of each competition.
+	- According to this definition, JSON format of answer data is validated.
 
 ### API Endpoint definition
 - Endpoint(URI) to calculate  in API Server should be defined at Flask API Server
