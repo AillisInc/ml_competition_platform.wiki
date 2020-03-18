@@ -18,9 +18,10 @@ You can define arbitrary name which exhibits the meaning of your metrics.
 In order to add original competition metrics, developer should define service class called by [MetricServiceFactoryClass](https://github.com/AillisInc/ml_competition_platform/blob/master/app/services/metric_service_factory.rb)
 
 #### Naming rule of service class
-The name of service class should be `<metrics_type> + Service`.
+The name of service class should be `<metrics_type> + Service`.  
+First Character of `<metrics_type>` should be uppercase and the second and subsequent characters should be lowercase.
 
-For example, in case metric type is `auc`, Service class name become `AucService`.
+For example, in case metric type is `auc`, Service class name become `AucService`.  
 In case of `mAP`, Service class name become `MapService`.
 
 
