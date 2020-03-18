@@ -10,24 +10,26 @@ Class diagram related to the definition of competition metrics is as follows.
 
 ## How to add original metrics
 
+### Define `metrics_type` at Competition model
+Define the value of original metrics_type at [Competition model](https://github.com/AillisInc/ml_competition_platform/blob/2975a382f55e49929a8be90aa6f6ad552baa01a4/app/models/competition.rb#L24)
+You can define arbitrary name which exhibits the meaning of your metrics.
 
 ### Define service class
 In order to add original competition metrics, developer should define service class called by [MetricServiceFactoryClass](https://github.com/AillisInc/ml_competition_platform/blob/master/app/services/metric_service_factory.rb)
 
-### Naming rule of service class
-The name of service class should be `<metric_type_name> + Service`.
+#### Naming rule of service class
+The name of service class should be `<metrics_type> + Service`.
 
 For example, in case metric type is `auc`, Service class name become `AucService`.
 In case of `mAP`, Service class name become `MapService`.
 
 
-### Interface of service class
+### Implement interface of service class
 Each service class should own common interface methods because it is called from various controllers or models via `MetricServiceFactoryClass`
 
 To implement the actual content of these interface, it is recommended for developer to create original service class by copying he default service class (such as [AUC](https://github.com/AillisInc/ml_competition_platform/blob/master/app/services/auc_service.rb) or [mAP](https://github.com/AillisInc/ml_competition_platform/blob/master/app/services/map_service.rb)).
 
-
-### Interface definition
+#### Interface definition of service class
 Common methods which should be defined at each service class is as follows
 
 - `request_data(answer_json, prediction_json)`
@@ -51,6 +53,10 @@ Common methods which should be defined at each service class is as follows
 	- Define the JSON schema of answer data of each competition.
 	- According to this definition, JSON format of answer data is validated.
 
-### API Endpoint definition
+### API endpoint definition
 - Endpoint(URI) to calculate  in API Server should be defined at Flask API Server
 - The endpoint of default metrics is defined at [here](https://github.com/AillisInc/ml_competition_api_server/blob/master/main.py#L21-L41)
+
+#### Naming rule of API endpoint
+- Name of API endpoint should be `/metrics/<metrics_type>`
+- For example, in case `metrics_type` is [`mAP`](https://github.com/AillisInc/ml_competition_platform/blob/1ef538f3985c9e3124bda7812e7b759425cacfc0/app/models/competition.rb#L24), the name of API endpoint become [`/metrics/mAP`](https://github.com/AillisInc/ml_competition_api_server/blob/32a367bc72b3f6f63253c4b80a3bb1eca9ac47d4/main.py#L34)
