@@ -134,8 +134,9 @@ To submit the prediction result, Click **Submit New Prediction** button.
 
 ---
 
-After clicking button, a form to submit the prediction result is shown.
-In this form, you can attach JSON file that all the prediction result is written and input the other information to reproduce the prediction result.
+After clicking button, a form to submit the prediction result is shown.  
+In this form, you can attach JSON file that all the prediction result was outputted.  
+And You can write the note in this form with Markdown format.
 
 ![image](https://user-images.githubusercontent.com/12205695/76738387-e065ea00-67ad-11ea-93d2-1542eebf1ac0.png)
 
